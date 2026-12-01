@@ -1,0 +1,300 @@
+@font-face {
+  font-family: 'dashboard';
+  src: url('Dashboard-Regular.otf') format('woff2'),
+       url('Dashboard-Regular.otf') format('woff');
+  font-weight: normal;
+  font-style: normal;
+}
+@font-face{
+    font-family: 'momt';
+      src: url('Mom«t___.ttf') format('woff2'),
+       url('Mom«t___.ttf') format('woff');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@media (min-width:1280px){
+    body{
+       background-color: black;
+    }
+    nav{
+        font-family: 'dashboard';
+        background-color: transparent;
+        padding: 1%;
+    }
+    .nombre{
+        font-size: 2.2em;
+        color:rgb(228, 220, 199);
+        margin-bottom: .3%;
+        text-decoration: none;
+    }
+    nav a{
+        font-size: 1.6em;
+        transition: .3s ease;
+        color: rgb(228, 220, 199);
+        border-radius: 0;
+        transition: .3s ease;
+    }
+    nav a:hover{
+        background-color: rgb(228, 220, 199);
+        color: rgb(46, 35, 31);
+        border-radius: 0;
+    }
+    .drawer{
+        border-radius: 0;
+        transition: .3s ease;
+    }
+    .drawer a{
+        border-radius: 0;
+    }
+    h1{
+        margin-top: 2%;
+        font-family: 'momt';
+        font-size: 1.6em;
+        color: white;
+        display: flex;
+        justify-content: center;
+    }
+    .areaVideo{
+        width: 80%;
+        height: 75vh;
+        margin: auto;
+    }
+    .equipo{
+        margin-left: 10%;
+        margin-top: 3%;
+        font-family: 'momt';
+    }
+    .equipo p{
+        color: white;
+    }
+    .equipo li{
+        color: white;
+    }
+    video{
+        width: 100%;
+        display: block;
+    }
+    .resumen{
+        color: rgb(0, 0, 0);
+        width: 80%;
+        padding: 2%;
+        font-size: 1.2em;
+        background-color: rgba(241, 229, 210, 0.801);
+        margin: auto;
+    }
+    .resumen span{
+        font-family: 'momt';
+    }
+    footer{
+        padding: 1%;
+        width: 100%;
+        margin-top: auto;
+        flex: 1;
+    }
+    footer p{
+        color: rgb(255, 255, 255);
+    }
+    footer a{
+        color: rgb(255, 255, 255);
+        text-decoration: none;
+        transition: .3s ease;
+    }
+    footer a:hover{
+        color: rgb(150, 150, 150);
+    }
+}
+/* TABLETS */
+@media (min-width: 768px) and (max-width: 1279px) {
+
+    body {
+        background-color: black;
+    }
+    nav{
+        font-family: 'dashboard';
+        background-color: transparent;
+        padding: 1%;
+    }
+    .nombre{
+        font-size: 2.2em;
+        color:rgb(228, 220, 199);
+        margin-bottom: .3%;
+        text-decoration: none;
+    }
+    nav a{
+        font-size: 1.6em;
+        transition: .3s ease;
+        color: rgb(228, 220, 199);
+        border-radius: 0;
+        transition: .3s ease;
+    }
+    nav a:hover{
+        background-color: rgb(228, 220, 199);
+        color: rgb(46, 35, 31);
+        border-radius: 0;
+    }
+    nav button{
+        border-radius: 0;
+        transition: .3s ease;
+        color: rgb(228, 220, 199);
+    }
+    nav button:hover{
+        background-color: rgb(228, 220, 199);
+        color: black;
+        border-radius: 0;
+    }
+    .drawer{
+        border-radius: 0;
+        background-color: transparent;
+        transition: .3s ease;
+    }
+    .drawer a{
+        border-radius: 0;
+    }
+
+    h1 {
+        font-family: 'momt';
+        color: white;
+        margin-top: 3%;
+        font-size: 1.5em;
+        text-align: center;
+    }
+
+    .areaVideo {
+        width: 90%;
+        height: auto;
+        margin: auto;
+    }
+
+    video {
+        width: 100%;
+        height: auto;
+        display: block;
+    }
+
+    .equipo {
+        color: white;
+        margin-left: 5%;
+        margin-top: 4%;
+        font-family: 'momt';
+    }
+
+    .resumen {
+        width: 90%;
+        padding: 3%;
+        margin: 5% auto;
+        font-size: 1.1em;
+        box-sizing: border-box;
+        background-color: rgba(241, 229, 210, 0.801);
+    }
+    .resumen span{
+        font-family: 'momt';
+    }
+
+    footer {
+        padding: 2%;
+        width: 100%;
+    }
+}
+
+@media (max-width: 768px){
+
+    body {
+        background-color: black;
+    }
+    nav{
+        font-family: 'dashboard';
+        background-color: transparent;
+        padding: 1%;
+    }
+    .nombre{
+        font-size: 1.7em;
+        color:rgb(228, 220, 199);
+        margin-bottom: .3%;
+        text-decoration: none;
+    }
+    nav a{
+        font-size: 1.6em;
+        transition: .3s ease;
+        color: rgb(228, 220, 199);
+        border-radius: 0;
+        transition: .3s ease;
+    }
+    nav a:hover{
+        background-color: rgb(228, 220, 199);
+        color: rgb(46, 35, 31);
+        border-radius: 0;
+    }
+    nav button{
+        color: rgb(228, 220, 199);
+        border-radius: 0;
+        transition: .2s ease;
+    }
+    nav button:hover{
+        border-radius: 0;
+        background-color: rgb(228, 220, 199);
+        color: black;
+    }
+    .drawer{
+        border-radius: 0;
+        transition: .3s ease;
+        background-color: transparent;
+    }
+    .drawer a{
+        border-radius: 0;
+    }
+
+    h1 {
+        color: white;
+        font-family: 'momt' ;
+        margin-top: 3%;
+        font-size: 1.3em;
+        text-align: center;
+    }
+
+    .areaVideo {
+        width: 90%;
+        height: auto;
+        margin: auto;
+    }
+
+    video {
+        width: 100%;
+        height: auto;
+        display: block;
+    }
+
+    .equipo {
+        color: white;
+        margin-left: 5%;
+        margin-top: 4%;
+        font-family: 'momt';
+    }
+
+    .resumen {
+        background-color:  rgba(241, 229, 210, 0.801);
+        width: 90%;
+        padding: 3%;
+        margin: 5% auto;
+        font-size: 1.1em;
+        box-sizing: border-box;
+    }
+    .resumen span{
+        font-family: 'momt';
+    }
+
+    footer {
+        padding: 2%;
+        width: 100%;
+        color: white;
+        font-size: .9em;
+    }
+    footer a{
+        text-decoration: none;
+        color: white;
+        transition: .2s ease;
+    }
+    footer a:hover{
+        color: rgb(153, 153, 153);
+    }
+}

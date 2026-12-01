@@ -1,0 +1,352 @@
+@font-face {
+  font-family: 'dashboard';
+  src: url('Dashboard-Regular.otf') format('woff2'),
+       url('Dashboard-Regular.otf') format('woff');
+  font-weight: normal;
+  font-style: normal;
+}
+@media (min-width:1280px){
+
+    body{
+        font-family: Arial, Helvetica, sans-serif;
+        background-image: url(../experimental/_DSC8808.jpg);
+        background-repeat: no-repeat;
+        background-size:cover;
+        background-position: center;
+        background-attachment: fixed;
+        min-height: 100vh;
+        width: 100%;
+    }
+    nav {
+        background-color: transparent;
+        padding: 1%;
+    }
+
+    nav a{
+        color: rgb(46, 58, 46);
+        font-size: 1.6em;
+        font-family: 'dashboard';
+        transition: .3s ease;
+        border-radius: 0;
+    }
+    nav a:hover{
+        background-color: rgb(46, 58, 46);
+        color: white;
+        border-radius: 0;
+    }
+
+    .container-fluid button {
+        color: black;
+    }
+
+    .nombre {
+        color: rgb(46, 58, 46);
+        font-size: 2.2em;
+        font-family: 'dashboard';
+        text-decoration: none;
+        margin-bottom: .3%;
+    }
+
+    .item4{
+        pointer-events: none;
+        opacity: 50%;
+    }
+
+    .contenedor{
+        display: flex;
+        gap: 5%;
+        width: 40%;
+        padding: 1%;
+        margin-left: 15%;
+        margin-top: 3%;
+        background-color:rgba(255, 255, 255, 0.521);
+    }
+
+    .texto{
+        color: black;
+    }
+
+    h1{
+        font-family:'dashboard';
+        font-size: 1.5em;
+    }
+
+    a{
+        text-decoration: none;
+        color: rgb(0, 0, 0);
+    }
+    .contacto a{
+        color: rgb(194, 132, 74);
+        transition: .2s ease;
+    }
+    .contacto a:hover{
+        color: rgb(66, 40, 40);
+    }
+
+    ul{
+        color: black;
+    }
+    .contacto li{
+        font-weight: bolder;
+        color: rgb(114, 69, 69);
+    }
+    img{
+        min-width: 300px;
+        max-width: 200%;
+        height: auto;
+        clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50% );
+    }
+    footer {
+        font-size: 1.1em;
+        padding: 1%;
+    }
+    footer p{
+        color: black;
+    }
+    footer a{
+        transition: .3s ease;
+    }
+    footer a:hover{
+        opacity: .6;
+    }
+}
+
+@media (min-width: 768px) and (max-width: 1279px) {
+
+    body {
+        font-family: Arial, Helvetica, sans-serif;
+        background-image: url(../experimental/_DSC8808.jpg);
+        background-repeat: no-repeat;
+        background-size: cover;
+        min-height: 100vh;
+    }
+
+    nav{
+        background-color: transparent;
+    }
+    .nombre {
+        color: rgb(46, 58, 46);
+        font-size: 2.2em;
+        font-family: 'dashboard';
+        text-decoration: none;
+        margin-bottom: .3%;
+    }
+    nav button{
+        margin-bottom: 1.5%;
+        color: white;
+        border-radius: 0;
+        transition: .3s ease;
+    }
+    nav button:hover{
+        background-color: white;
+        color: rgb(46, 58, 46);
+    }
+    nav a{
+        color: rgb(46, 58, 46);
+        font-size: 1.6em;
+        font-family: 'dashboard';
+        transition: .3s ease;
+        border-radius: 0;
+    }
+    nav a:hover{
+        background-color: rgb(46, 58, 46);
+        color: white;
+        border-radius: 0;
+    }
+    .item4{
+        pointer-events: none;
+        opacity: 50%;
+    }
+    .drawer {
+        color: transparent;
+        border-radius: 0;
+        transition: .3s ease;
+    }
+    .drawer a:hover {
+        background-color: rgb(46, 58, 46);;
+        color: white;
+        border-radius: 0;
+    }
+    .encabezado {
+        position: relative;
+        top: 0;
+        width: 100%;
+        padding: 15px;
+    }
+
+    .nombre {
+        color: rgb(46, 58, 46);
+        font-size: 2.2em;
+        font-family: 'dashboard';
+        text-decoration: none;
+        margin-bottom: .3%;
+    }
+
+    .drawer{
+        background-color: transparent;
+        border-radius: 0;
+        transition: .3s ease;
+    }
+    .drawer a{
+        border-radius: 0;
+        transition: .3s ease;
+    }
+
+
+
+    .contenedor {
+        display: flex;
+        align-items: center;
+        gap: 3%;
+        width: 60%;
+        height: auto;
+        margin-left: 12%;
+        padding: 2%;
+        background-color: rgba(255, 255, 255, 0.521);
+    }
+    .contacto a{
+        color: rgb(194, 132, 74);
+        text-decoration: none;
+        transition: .3s ease;
+    }
+    .contacto a:hover{
+        color: rgb(114, 69, 69);
+    }
+    img {
+        width: 170%;
+        min-width: 200px;
+        clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%);
+    }
+
+    h1 {
+        font-size: 1.4em;
+        font-family: 'dashboard';
+
+    }
+
+    footer {
+        color: black;
+        padding: 1%;
+    }
+    footer a{
+        text-decoration: none;
+        color: black;
+        transition: .3s ease;
+    }
+    footer a:hover{
+        opacity: .6;
+    }
+
+}
+@media (max-width: 767px) {
+
+    body {
+        font-family: Arial, Helvetica, sans-serif;
+        background-image: url(../experimental/_DSC8808.jpg);
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center;
+        background-attachment: scroll;
+        min-height: 100vh;
+        display: block;
+        margin: 0;
+    }
+
+    nav{
+        background-color: transparent;
+    }
+    nav button{
+        margin-bottom: 3%;
+        color: black;
+    }
+    .encabezado {
+        position: relative;
+        top: 0;
+        width: 100%;
+        padding: 10px;
+    }
+
+    .nombre {
+        color: rgb(46, 58, 46);
+        font-size: 1.7em;
+        font-family: 'dashboard';
+        text-decoration: none;
+        margin-bottom: .3%;
+    }
+
+    nav a {
+        color: rgb(46, 58, 46);
+        font-size: 1em;
+        font-family: 'dashboard';
+    }
+
+    .drawer {
+        color: transparent;
+        border-radius: 0;
+        transition: .3s ease;
+    }
+    .drawer-body a:hover {
+        background-color: rgba(0, 0, 0, 0.74);
+        color: rgb(231, 207, 184);
+        border-radius: 0;
+    }
+
+    .contenedor {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 25px;
+        width: 90%;
+        height: 40%;
+        margin: 30px auto;
+        padding: 5%;
+        background-color: rgba(255, 255, 255, 0.521);
+    }
+
+    .texto {
+        width: 100%;
+    }
+
+    .foto {
+        width: 80%;
+    }
+
+    img {
+        width: 100%;
+        min-width: 200px;
+        height: auto;
+        clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%);
+    }
+
+    h1 {
+        font-size: 1.4em;
+        font-family: 'dashboard';
+    }
+    .contacto a{
+        color: rgb(194, 132, 74);
+        text-decoration: none;
+        transition: .3s ease;
+    }
+    .contacto a:hover{
+        color: rgb(114, 69, 69);
+    }
+    .contacto li {
+        overflow-wrap: anywhere;
+    }
+
+    footer {
+        padding: 1%;
+        font-size: .8em;
+        color: black;
+    }
+    footer a{
+        text-decoration: none;
+        color: rgb(0, 0, 0);
+        transition: .3s ease;
+    }
+    footer a:hover{
+        color: white;
+    }
+
+}
+

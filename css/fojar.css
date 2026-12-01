@@ -1,0 +1,366 @@
+@font-face {
+  font-family: 'dashboard';
+  src: url('Dashboard-Regular.otf') format('woff2'),
+       url('Dashboard-Regular.otf') format('woff');
+  font-weight: normal;
+  font-style: normal;
+}
+@media (min-width:1280px){
+    body{
+       background-color: black;
+    }
+    nav{
+        font-family: 'dashboard';
+        background-color: transparent;
+        padding: 1%;
+    }
+    .nombre{
+        font-size: 2.2em;
+        color:rgb(228, 220, 199);
+        margin-bottom: .3%;
+        text-decoration: none;
+    }
+    nav a{
+        font-size: 1.6em;
+        transition: .3s ease;
+        color: rgb(228, 220, 199);
+
+    }
+    nav a:hover{
+        background-color: rgb(228, 220, 199);
+        color: rgb(46, 35, 31);
+        border-radius: 0;
+    }
+    h1{
+        font-family: 'Times New Roman', Times, serif;
+        font-size: 1.6em;
+        padding: 1%;
+        display: flex;
+        justify-content: center;
+        color: white;
+        text-decoration: underline;
+    }
+    main p{
+        color: white;
+        font-family: 'Times New Roman', Times, serif;
+        font-size: 1.2em;
+        display: flex;
+        justify-content: center;
+        text-align: center;
+    }
+    main{
+        width: 100%;
+        margin: auto;
+        gap: 2%;
+    }
+    .bloqueFoto1{
+        margin-top: 4%;
+        width: 100%;
+        height: 85vh;
+        display: flex;
+        justify-content: center;
+    }
+    .bloqueFoto2{
+        margin-top: 5%;
+        width: 100%;
+        height: 80vh;
+        display: flex;
+        justify-content: center;
+        gap: 2%;
+    }
+    .bloqueFoto2-2{
+        height: 80%;
+    }
+    .bloqueFoto3{
+        margin-top: 5%;
+        width: 100%;
+        height: 80vh;
+        display: flex;
+        justify-content: center;
+        gap: 10%;
+    }
+    .bloqueFoto4{
+        margin-top: 4%;
+        width: 100%;
+        height: 90vh;
+        display: flex;
+        justify-content: center;
+        margin-bottom: 2%;
+    }
+    .proyectos{
+        margin-top: 2%;
+        display: flex;
+        justify-content: center;
+        gap: 7%;
+        background-color: rgba(255, 255, 255, 0.521);
+    }
+    .proyectos a{
+        padding: 1.3%;
+        font-size: 1.2em;
+        color: rgb(0, 0, 0);
+        transition: .2s ease;
+    }
+    .proyectos a:hover{
+        color: rgb(207, 202, 207);
+    }
+
+    footer{
+        color: rgb(228, 220, 199);
+        padding: 1%;
+    }
+    footer a{
+        text-decoration: none;
+        color: rgb(228, 220, 199);
+        transition: .3s ease;
+    }
+    footer a:hover{
+        color: rgb(128, 122, 107);
+    }
+}
+
+@media (min-width: 768px) and (max-width: 1279px) {
+
+    body {
+        background-color: black;
+    }
+    nav{
+        font-family: 'dashboard';
+        background-color: transparent;
+        padding: 1%;
+    }
+    .nombre{
+        font-size: 2.2em;
+        color:rgb(228, 220, 199);
+        text-decoration: none;
+    }
+    nav a{
+        font-size: 1.6em;
+        margin-bottom: 1.7%;
+        transition: .3s ease;
+        color: rgb(228, 220, 199);
+
+    }
+    nav a:hover{
+        background-color: rgb(228, 220, 199);
+        color: rgb(46, 35, 31);
+        border-radius: 0;
+    }
+    nav button{
+        color: rgb(228, 220, 199);
+        margin-bottom: 1.5%;
+        border-radius: 0;
+        transition: .3s ease;
+    }
+    nav button:hover{
+        background-color: rgb(228, 220, 199);
+        color: rgb(46, 35, 31);
+        margin-bottom: 1.5%;
+        border-radius: 0;
+    }
+    .drawer{
+        background-color: transparent;
+        border-radius: 0;
+    }
+    .drawer a{
+        border-radius: 0;
+    }
+
+    h1 {
+        font-size: 1.4em;
+        padding: 2%;
+        text-align: center;
+        color: white;
+        text-decoration: underline 2px white;
+        font-family: 'Times New Roman', Times, serif;
+    }
+
+    main p {
+        font-size: 1.1em;
+        padding: 0 3%;
+        text-align: center;
+        color: white;
+        font-family: 'Times New Roman', Times, serif;
+    }
+
+    .bloqueFoto1,
+    .bloqueFoto2,
+    .bloqueFoto3,
+    .bloqueFoto4 {
+        width: 100%;
+        height: auto;
+        margin-top: 4%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+        margin-bottom: 2%;
+    }
+
+    .bloqueFoto1 img,
+    .bloqueFoto2 img,
+    .bloqueFoto3 img,
+    .bloqueFoto4 img {
+        max-width: 90%;
+        max-height: 75vh;
+        height: auto;
+        object-fit: contain;
+        margin-bottom: 2%;
+    }
+
+    .bloqueFoto2-2 {
+        height: auto;
+    }
+    .proyectos{
+        margin-top: 2%;
+        display: flex;
+        justify-content: center;
+        gap: 7%;
+        background-color: rgba(216, 216, 216, 0.521);
+    }
+    .proyectos a{
+        padding: 1.3%;
+        font-size: 1.1em;
+        color: rgb(0, 0, 0);
+        transition: .2s ease;
+    }
+    .proyectos a:hover{
+        color: rgb(207, 202, 207);
+    }
+
+    footer{
+        color: rgb(228, 220, 199);
+        padding: 1%;
+    }
+    footer a{
+        text-decoration: none;
+        color: rgb(228, 220, 199);
+        transition: .3s ease;
+    }
+    footer a:hover{
+        color: rgb(128, 122, 107);
+    }
+}
+
+@media (max-width: 768px){
+
+    body {
+        background-color: black;
+    }
+    nav{
+        font-family: 'dashboard';
+        background-color: transparent;
+        padding: 1%;
+    }
+    .nombre{
+        font-size: 1.6em;
+        color:rgb(228, 220, 199);
+        text-decoration: 0;
+    }
+    nav a{
+        font-size: 1.2em;
+        margin-bottom: 1.7%;
+        transition: .3s ease;
+        color: rgb(228, 220, 199);
+
+    }
+    nav a:hover{
+        background-color: rgb(228, 220, 199);
+        color: rgb(46, 35, 31);
+        border-radius: 0;
+    }
+    nav button{
+        color: rgb(228, 220, 199);
+        margin-bottom: 2.5%;
+        border-radius: 0;
+    }
+    nav button:hover{
+        background-color: rgb(228, 220, 199);
+        color: rgb(46, 35, 31);
+        margin-bottom: 1.5%;
+        border-radius: 0;
+    }
+    .drawer{
+        background-color: transparent;
+        border-radius: 0;
+    }
+    .drawer a{
+        border-radius: 0;
+    }
+
+    h1 {
+        font-size: 1.4em;
+        padding: 2%;
+        text-align: center;
+        color: white;
+        text-decoration: underline 2px white;
+        font-family: 'Times New Roman', Times, serif;
+    }
+
+    main p {
+        font-size: 1.1em;
+        padding: 0 3%;
+        text-align: center;
+        color: white;
+        font-family: 'Times New Roman', Times, serif;
+    }
+
+    .bloqueFoto1,
+    .bloqueFoto2,
+    .bloqueFoto3,
+    .bloqueFoto4 {
+        width: 100%;
+        height: auto;
+        margin-top: 4%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+        margin-bottom: 2%;
+        gap: 2%;
+    }
+
+    .bloqueFoto1 img,
+    .bloqueFoto2 img,
+    .bloqueFoto3 img,
+    .bloqueFoto4 img {
+        max-width: 90%;
+        max-height: 75vh;
+        height: auto;
+        object-fit: contain;
+        margin-bottom: 2%;
+    }
+
+    .bloqueFoto2-2 {
+        height: auto;
+    }
+
+    .proyectos{
+        margin-top: 2%;
+        display: flex;
+        justify-content: center;
+        gap: 7%;
+        background-color: rgba(216, 216, 216, 0.521);
+    }
+    .proyectos a{
+        padding: 1.3%;
+        font-size: 1em;
+        color: rgb(0, 0, 0);
+        transition: .2s ease;
+    }
+    .proyectos a:hover{
+        color: rgb(207, 202, 207);
+    }
+
+    footer{
+        color: rgb(228, 220, 199);
+        padding: 1%;
+    }
+    footer a{
+        text-decoration: none;
+        color: rgb(228, 220, 199);
+        transition: .3s ease;
+    }
+    footer a:hover{
+        color: rgb(128, 122, 107);
+    }
+}
